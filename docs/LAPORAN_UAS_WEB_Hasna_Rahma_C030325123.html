@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Laporan_UAS_WEB_Hasna_Rahma_C030325123</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; color: #1e293b; line-height: 1.55; font-size: 10.5pt; max-width: 820px; margin: 0 auto; padding: 24px; }
+  .cover { text-align: center; padding: 60px 24px; border: 2px solid #0b2545; border-radius: 12px; page-break-after: always; }
+  .badge { display: inline-block; background: #d97706; color: #fff; font-weight: 700; font-size: 9pt; padding: 4px 12px; border-radius: 999px; letter-spacing: .05em; text-transform: uppercase; }
+  h1 { color: #0b2545; font-size: 22pt; margin: 16px 0 8px; }
+  h2 { color: #0b2545; font-size: 14pt; border-bottom: 2px solid #0b2545; padding-bottom: 4px; margin-top: 24px; }
+  h3 { color: #1d4ed8; font-size: 11.5pt; margin-top: 16px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 9.5pt; }
+  th, td { border: 1px solid #cbd5e1; padding: 7px 9px; text-align: left; vertical-align: top; }
+  th { background: #0b2545; color: #fff; }
+  tr:nth-child(even) td { background: #f8fafc; }
+  code, pre { font-family: Consolas, monospace; font-size: 8.8pt; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 12px; border-radius: 8px; overflow-x: auto; white-space: pre-wrap; }
+  .box { background: #f1f5f9; border-left: 4px solid #1d4ed8; padding: 10px 14px; border-radius: 6px; margin: 12px 0; }
+  .shot { border: 1.5px dashed #94a3b8; border-radius: 8px; padding: 16px; text-align: center; color: #64748b; background: #f8fafc; margin: 10px 0; font-size: 9pt; }
+  .shot img { max-width: 100%; height: auto; border-radius: 6px; margin-top: 6px; }
+  .meta-table { max-width: 520px; margin: 32px auto; }
+  .print-btn { background: #0b2545; color: #fff; border: none; padding: 10px 18px; border-radius: 8px; font-weight: 700; cursor: pointer; margin-bottom: 16px; }
+  @media print { .no-print { display: none; } body { padding: 0; } }
+</style>
+</head>
+<body>
+
+<div class="no-print" style="text-align:right;">
+  <button class="print-btn" onclick="window.print()">Cetak / Simpan sebagai PDF</button>
+</div>
+
+<div class="cover">
+  <div class="badge">Ujian Akhir Semester — Praktik Web</div>
+  <h1>LAPORAN PROJECT<br>PORTAL KERJA SAMA DAN INTERNASIONAL</h1>
+  <p style="font-size:12pt;color:#1d4ed8;font-weight:600;margin-top:8px;">Modul Khusus: Daftar MoU &amp; Program Pertukaran (Project No. 29)</p>
+
+  <table class="meta-table">
+    <tr><th style="width:42%;">Mata Kuliah</th><td>WEB (Praktik Berbasis Project)</td></tr>
+    <tr><th>Program Studi</th><td>Teknik Informatika — Semester III</td></tr>
+    <tr><th>Dosen Pengampu</th><td>Arifin Noor Asyikin</td></tr>
+    <tr><th>Nama Mahasiswa</th><td><strong>Hasna Rahma</strong></td></tr>
+    <tr><th>NIM</th><td><strong>C030325123</strong></td></tr>
+    <tr><th>Nomor Absen / Project</th><td><strong>29</strong></td></tr>
+    <tr><th>Institusi / Unit</th><td>Kerja Sama dan Internasional (KUI)</td></tr>
+    <tr><th>Data Utama Modul Khusus</th><td><code>agreements</code>, <code>exchange_programs</code></td></tr>
+    <tr><th>Stack Teknologi</th><td>Laravel 13, Blade, Tailwind CSS v4, Alpine.js, MySQL, PostgreSQL Supabase, Vercel</td></tr>
+    <tr><th>Tautan GitHub</th><td><em>[Isi tautan repositori GitHub Anda]</em></td></tr>
+    <tr><th>URL Vercel (Online)</th><td><em>[Isi URL Vercel hasil deploy]</em></td></tr>
+    <tr><th>URL Video YouTube</th><td><em>[Isi URL video demo 5–8 menit (unlisted/public)]</em></td></tr>
+  </table>
+
+  <p style="margin-top:40px;font-size:10pt;color:#475569;">Banjarmasin, Desember 2026</p>
+</div>
+
+<h2>1. Ringkasan Proyek &amp; Alur Kerja</h2>
+<p>Proyek ini membangun portal web resmi <strong>Kantor Urusan Internasional &amp; Kerja Sama (KUI)</strong> dari tahap penyusunan <em>Product Requirements Document (PRD)</em>, perancangan antarmuka di <strong>Google Stitch</strong> (terintegrasi MCP ke Antigravity IDE), pengembangan backend &amp; frontend menggunakan <strong>Laravel 13</strong>, pengujian otomatis (<code>php artisan test</code>), hingga konfigurasi migrasi <strong>PostgreSQL Supabase</strong>, <strong>Supabase Storage</strong>, dan deployment ke <strong>Vercel</strong>.</p>
+
+<div class="box">
+  <strong>Alur Pengerjaan (1 → 12):</strong><br>
+  PRD (<code>docs/PRD.md</code>) → <code>AGENTS.md</code> &amp; prompt desain → Google Stitch (5 layar + 2x revisi) → Ekspor MCP ke <code>design/</code> → OpenCode &amp; Laravel 13 + Git → Frontend Publik (Blade + Tailwind v4 + Alpine.js) → Backend CRUD + RBAC + 10 Feature Test → Siap Migrasi PostgreSQL Supabase &amp; Supabase Storage → Deploy Vercel.
+</div>
+
+<h2>2. Rancangan Basis Data (6 Tabel Utama selain <code>users</code>)</h2>
+<table>
+  <thead>
+    <tr><th>Tabel</th><th>Fungsi</th><th>Kolom Penting</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><code>users</code></td><td>Akun panel admin &amp; editor</td><td><code>name</code>, <code>email</code>, <code>password</code>, <code>role</code> (<code>admin</code>/<code>editor</code>)</td></tr>
+    <tr><td><code>agreements</code></td><td><strong>Modul khusus</strong> — Daftar MoU/MoA/IA</td><td><code>document_number</code> (unique), <code>slug</code> (unique), <code>partner_name</code>, <code>country</code>, <code>scope</code>, <code>document_type</code>, <code>focus_area</code>, <code>start_date</code>, <code>end_date</code>, <code>status</code>, <code>document_url</code>, <code>image_path</code></td></tr>
+    <tr><td><code>exchange_programs</code></td><td><strong>Modul khusus</strong> — Program Pertukaran</td><td><code>agreement_id</code> (FK nullable), <code>slug</code> (unique), <code>partner_university</code>, <code>country</code>, <code>direction</code>, <code>program_type</code>, <code>quota</code>, <code>deadline_date</code>, <code>status</code>, <code>requirements</code></td></tr>
+    <tr><td><code>posts</code></td><td>Berita &amp; Pengumuman</td><td><code>category</code> (<code>berita</code>/<code>pengumuman</code>), <code>slug</code> (unique), <code>title</code>, <code>excerpt</code>, <code>body</code>, <code>status</code>, <code>published_at</code></td></tr>
+    <tr><td><code>study_programs</code></td><td>Program studi</td><td><code>code</code> (unique), <code>name</code>, <code>slug</code> (unique), <code>degree</code>, <code>accreditation</code>, <code>coordinator</code></td></tr>
+    <tr><td><code>facilities</code></td><td>Fasilitas layanan internasional</td><td><code>name</code>, <code>slug</code> (unique), <code>category</code>, <code>location</code>, <code>capacity</code></td></tr>
+    <tr><td><code>site_settings</code></td><td>Konten hero, sambutan, visi-misi, footer</td><td><code>key</code> (unique), <code>value</code>, <code>group</code></td></tr>
+  </tbody>
+</table>
+<p><em>Catatan kompatibilitas:</em> Seluruh migration menggunakan tipe <code>string</code> standar (bukan <code>enum</code> spesifik MySQL) sehingga dapat dijalankan mulus pada MySQL lokal maupun PostgreSQL Supabase.</p>
+
+<h2>3. Hak Akses (RBAC) &amp; Daftar Rute</h2>
+<table>
+  <thead>
+    <tr><th>Peran</th><th>Akses yang Diizinkan</th><th>Ditolak (HTTP 403)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Publik</strong></td><td><code>/</code>, <code>/profil</code>, <code>/mou</code>, <code>/mou/{slug}</code>, <code>/pertukaran</code>, <code>/pertukaran/{slug}</code>, <code>/berita</code>, <code>/pengumuman</code>, <code>/program-studi</code>, <code>/fasilitas</code></td><td>Semua rute <code>/admin/*</code> (redirect <code>/login</code>)</td></tr>
+    <tr><td><strong>Editor</strong></td><td><code>/admin</code>, <code>/admin/agreements</code>, <code>/admin/exchange-programs</code>, <code>/admin/posts</code></td><td><code>/admin/users</code>, <code>/admin/settings</code>, <code>/admin/study-programs</code>, <code>/admin/facilities</code></td></tr>
+    <tr><td><strong>Admin</strong></td><td>Akses penuh ke semua modul termasuk manajemen pengguna &amp; pengaturan situs</td><td>Tidak boleh menghapus akun sendiri</td></tr>
+  </tbody>
+</table>
+
+<h2>4. Bukti Tugas Wajib (Bagian A: 1–12)</h2>
+
+<h3>Tugas 1 &amp; 2 — PRD, AGENTS.md &amp; Prompt Desain</h3>
+<p>Tersedia di repositori: <code>docs/PRD.md</code>, <code>AGENTS.md</code>, dan <code>docs/prompt-desain.md</code>.</p>
+
+<h3>Tugas 3, 4, 5 &amp; 6 — Google Stitch, Revisi 2x, API Key &amp; MCP</h3>
+<ul>
+  <li><strong>Project ID Stitch</strong>: <code>projects/3499394226551177406</code> — <em>Portal Kerja Sama dan Internasional (Project 29)</em></li>
+  <li><strong>Design System ID</strong>: <code>assets/26e2c2c7d9fa43c38707da7809251bde</code></li>
+  <li><strong>File ekspor di <code>design/</code></strong>: <code>beranda-desktop.html</code>, <code>daftar-mou.html</code>, <code>program-pertukaran.html</code>, <code>beranda-mobile.html</code>, <code>admin-dashboard.html</code>, <code>REVISION_LOG.md</code>.</li>
+  <li><strong>Revisi 1</strong>: Penambahan legenda status kode warna (<code>Aktif</code>/<code>Akan Berakhir</code>/<code>Berakhir</code>), tag bidang kerja sama, ikon dokumen, dan tipografi monospace pada nomor dokumen Daftar MoU.</li>
+  <li><strong>Revisi 2</strong>: Penajaman kontras tombol CTA Hero (amber <code>#D97706</code>), pemisah vertikal bar 4 statistik melayang, dan penonjolan badge tenggat waktu.</li>
+</ul>
+<div class="shot"><strong>[Tempel Screenshot Halaman Proyek Google Stitch &amp; Semua Layar Revisi]</strong></div>
+<div class="shot"><strong>[Tempel Screenshot API Key Google Stitch — PASTIKAN KEY DISAMARKAN!]</strong></div>
+
+<h3>Tugas 7 — OpenCode &amp; Laravel 13 + Repositori Git</h3>
+<pre>$ opencode --version
+1.19.6</pre>
+<p>Inisialisasi Laravel 13 (<code>v13.49.0</code>) pada branch Git <code>main</code> tanpa mengunggah <code>.env</code>, API key, maupun kredensial rahasia.</p>
+
+<h3>Tugas 8 — Prompt Frontend &amp; Tampilan Publik (Desktop 1366px &amp; Mobile 360px)</h3>
+<p>Prompt tersimpan di <code>docs/prompt-frontend.md</code>. Antarmuka dibangun dengan Blade, Tailwind CSS v4, dan Alpine.js tanpa horizontal overflow pada lebar 360 px dan 1366 px.</p>
+<div class="shot"><strong>[Tempel Screenshot Desktop 1366px — Beranda &amp; Daftar MoU]</strong></div>
+<div class="shot"><strong>[Tempel Screenshot Mobile 360px — Beranda &amp; Menu Navigasi]</strong></div>
+
+<h3>Tugas 9 — Prompt Backend, CRUD Admin &amp; Hasil Pengujian</h3>
+<p>Prompt tersimpan di <code>docs/prompt-backend.md</code>. Berikut hasil aktual eksekusi <code>php artisan test</code> (tersimpan di <code>docs/output-test.txt</code>):</p>
+<pre>   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application returns a successful response
+
+   PASS  Tests\Feature\PortalTest
+  ✓ public portal pages load successfully
+  ✓ mou catalog supports filters and unique slug detail
+  ✓ exchange catalog filters and detail show related mou
+  ✓ guest is redirected to login and can authenticate
+  ✓ editor can crud agreements with auto unique slug
+  ✓ server side validation rejects invalid agreement payload
+  ✓ editor is forbidden from user management and admin only modules
+  ✓ admin can manage users and cannot delete self
+
+  Tests:    10 passed (64 assertions)
+  Duration: 6.55s</pre>
+<div class="shot"><strong>Bukti Penolakan RBAC (Editor mengakses <code>/admin/users</code> → HTTP 403):</strong><img src="bukti-rbac-403-editor.png" alt="Halaman 403 Akses Ditolak"></div>
+
+<h3>Tugas 10 &amp; 11 — Supabase (Data API Nonaktif), PostgreSQL &amp; Storage</h3>
+<p>Adapter <code>league/flysystem-aws-s3-v3</code> sudah terpasang dan dikonfigurasi pada disk <code>supabase</code> di <code>config/filesystems.php</code>. Template konfigurasi tersedia di <code>.env.supabase.example</code>.</p>
+<div class="shot"><strong>[Tempel Screenshot Dashboard Supabase dengan Data API Nonaktif]</strong></div>
+<div class="shot"><strong>[Tempel Screenshot Table Editor Supabase &amp; Output <code>php artisan migrate --seed</code>]</strong></div>
+
+<h3>Tugas 12 — Deployment Vercel &amp; Pengujian Online</h3>
+<p>Berkas serverless Vercel sudah disiapkan: <code>api/index.php</code>, <code>vercel.json</code>, dan <code>.vercelignore</code>.</p>
+<div class="shot"><strong>[Tempel Screenshot Portal Online di URL Vercel (Publik &amp; Admin)]</strong></div>
+
+<h2>5. Pustaka &amp; Dependensi (<code>libraries.txt</code>)</h2>
+<p>Daftar lengkap dependensi backend (Composer) dan frontend (NPM) tersimpan di berkas <code>libraries.txt</code> pada root proyek (PHP 8.3.37, Laravel 13.49.0, Flysystem AWS S3 v3, PHPUnit 12.5, Tailwind CSS 4, Alpine.js, Vite 7).</p>
+
+<h2>6. Kesimpulan</h2>
+<p>Seluruh fitur dasar portal, modul khusus Project 29 (<strong>Daftar MoU</strong> dan <strong>Program Pertukaran</strong>), validasi server, paginasi, slug unik, pemisahan hak akses <code>admin</code>/<code>editor</code> dengan penolakan HTTP <code>403</code>, serta 10 pengujian otomatis telah berjalan baik. Struktur aplikasi juga telah siap untuk migrasi PostgreSQL Supabase, Supabase Storage, dan deployment Vercel.</p>
+
+</body>
+</html>

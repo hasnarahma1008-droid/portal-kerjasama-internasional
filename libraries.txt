@@ -1,0 +1,40 @@
+# Daftar Pustaka / Dependensi — Portal Kerja Sama dan Internasional (Project 29)
+# Mahasiswa: Hasna Rahma (C030325123) | Teknik Informatika Semester III
+
+[Runtime]
+PHP 8.3.37
+Node.js v24.19.0
+Composer 2.10.3
+OpenCode 1.19.6
+
+[Backend - Composer (Laravel 13)]
+laravel/framework ^13.0 (terpasang v13.49.0)
+laravel/tinker ^3.2
+league/flysystem-aws-s3-v3 ^3.35 (terpasang v3.35.3, adapter S3-compatible Supabase Storage)
+nesbot/carbon ^3.16
+guzzlehttp/guzzle ^8.8
+
+[Backend Dev & Testing]
+phpunit/phpunit ^12.5
+laravel/pail ^1.3
+laravel/pint ^1.33
+fakerphp/faker ^1.24
+mockery/mockery ^1.6
+nunomaduro/collision ^8.10
+
+[Frontend - NPM]
+tailwindcss ^4.0.0
+@tailwindcss/vite ^4.0.0
+alpinejs (latest)
+vite ^7.0.7
+laravel-vite-plugin ^2.0.0
+axios ^1.11.0
+concurrently ^9.0.1
+
+[Font & Cloud Services]
+Google Fonts: Plus Jakarta Sans, Inter
+Database Lokal: MySQL 8.x (atau SQLite untuk uji cepat)
+Database Online: PostgreSQL (Supabase, Data API nonaktif)
+Storage Online: Supabase Storage (bucket publik: kui-media)
+Hosting Online: Vercel (runtime vercel-php@0.7.3)
+Desain UI: Google Stitch (MCP StitchMCP)

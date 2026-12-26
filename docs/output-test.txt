@@ -1,0 +1,20 @@
+$ php artisan test
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application returns a successful response                                                                1.48s
+
+   PASS  Tests\Feature\PortalTest
+  ✓ public portal pages load successfully                                                                        2.36s
+  ✓ mou catalog supports filters and unique slug detail                                                          0.58s
+  ✓ exchange catalog filters and detail show related mou                                                         0.53s
+  ✓ guest is redirected to login and can authenticate                                                            0.56s
+  ✓ editor can crud agreements with auto unique slug                                                             0.09s
+  ✓ server side validation rejects invalid agreement payload                                                     0.06s
+  ✓ editor is forbidden from user management and admin only modules                                              0.12s
+  ✓ admin can manage users and cannot delete self                                                                0.19s
+
+  Tests:    10 passed (64 assertions)
+  Duration: 6.55s

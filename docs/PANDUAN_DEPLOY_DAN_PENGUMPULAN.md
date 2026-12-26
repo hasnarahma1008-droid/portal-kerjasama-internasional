@@ -41,7 +41,7 @@ Dokumen ini merangkum langkah-langkah akhir yang memerlukan akun pribadi mahasis
 2. **Nonaktifkan Data API** sesuai ketentuan soal (*Project Settings → API → Data API → Disabled*) dan ambil tangkapan layar dashboard.
 3. Buat **Storage Bucket** publik bernama `kui-media` (*Storage → New bucket → Public*).
 4. Buat **S3 Access Key** di *Storage → Settings → S3 Access Keys*.
-5. Pasang adapter S3 di proyek (diperlukan saat `MEDIA_DISK=supabase`):
+5. Adapter S3 (`league/flysystem-aws-s3-v3`) sudah terpasang. Jika perlu memasang ulang:
    ```powershell
    composer require league/flysystem-aws-s3-v3
    ```
@@ -93,13 +93,15 @@ Dokumen ini merangkum langkah-langkah akhir yang memerlukan akun pribadi mahasis
 | 4 | Eksekusi & revisi 2x di Stitch | Screenshot layar di Stitch + `design/REVISION_LOG.md` |
 | 5 | API key Stitch | Screenshot API Key (disamarkan!) |
 | 6 | MCP Stitch & ekspor `design/` | Proyek `projects/3499394226551177406` + 5 HTML di `design/` |
-| 7 | OpenCode & Laravel 13 + Git | Jalankan `opencode --version` di terminal (screenshot) + repo Git |
+| 7 | OpenCode & Laravel 13 + Git | `docs/opencode-version.txt` (`1.19.6`) + screenshot + repo Git |
 | 8 | Prompt frontend & halaman publik | `docs/prompt-frontend.md` + screenshot desktop (`1366px`) & mobile (`360px`) |
-| 9 | Prompt backend, CRUD & test | `docs/prompt-backend.md` + screenshot hasil `php artisan test` |
+| 9 | Prompt backend, CRUD & test | `docs/prompt-backend.md` + `docs/output-test.txt` (`10 passed, 64 assertions`) |
 | 10 | Akun & proyek Supabase | Screenshot dashboard dengan Data API nonaktif |
-| 11 | Migrasi PostgreSQL & Storage | Screenshot Table Editor & hasil `php artisan migrate --seed` |
-| 12 | Deploy Vercel | URL Vercel, tautan GitHub, akun admin uji dikirim terpisah |
+| 11 | Migrasi PostgreSQL & Storage | `league/flysystem-aws-s3-v3` + `.env.supabase.example` + screenshot Table Editor & `migrate --seed` |
+| 12 | Deploy Vercel | `api/index.php`, `vercel.json`, `.vercelignore` + URL Vercel, tautan GitHub, akun admin uji |
 
-**Berkas Laporan Akhir**:
-- `Laporan_UAS_WEB_Hasna_Rahma_C030325123.pdf`
+**Berkas Laporan & Pendukung**:
+- `libraries.txt` — daftar pustaka & versi dependensi
+- `docs/LAPORAN_UAS_WEB_Hasna_Rahma_C030325123.html` — buka di browser → **Print → Save as PDF** menjadi `Laporan_UAS_WEB_Hasna_Rahma_C030325123.pdf`
+- `docs/SKRIP_VIDEO_DEMO_5_8_MENIT.md` — naskah demo YouTube (5–8 menit) & prediksi tanya jawab penguji
 - Video simulasi YouTube (durasi 5–8 menit, `unlisted` atau `public`)

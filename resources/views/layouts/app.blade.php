@@ -57,7 +57,7 @@
                         </a>
                     @endauth
 
-                    <button type="button" @click="open = !open" aria-label="Buka menu navigasi"
+                    <button type="button" @click="open = !open" :aria-expanded="open.toString()" aria-label="Buka menu navigasi"
                             class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-200 text-navy-900 hover:bg-slate-100 transition">
                         <svg x-show="!open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
                         <svg x-show="open" x-cloak class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
