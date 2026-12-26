@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Program Pertukaran Internasional — KUI Portal</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary": "#ffffff",
+            "inverse-surface": "#2d3133",
+            "tertiary-fixed": "#ffdcc3",
+            "secondary-fixed-dim": "#b7c4ff",
+            "error": "#ba1a1a",
+            "on-secondary-fixed-variant": "#0039b5",
+            "inverse-on-surface": "#eff1f3",
+            "on-primary-container": "#778db2",
+            "on-primary-fixed": "#001c3b",
+            "surface-container-lowest": "#ffffff",
+            "outline-variant": "#c4c6cf",
+            "primary-container": "#0b2545",
+            "surface": "#f7f9fb",
+            "error-container": "#ffdad6",
+            "surface-bright": "#f7f9fb",
+            "primary-fixed": "#d5e3ff",
+            "on-tertiary": "#ffffff",
+            "on-surface-variant": "#44474e",
+            "secondary-fixed": "#dce1ff",
+            "on-tertiary-fixed-variant": "#6e3900",
+            "surface-tint": "#495f82",
+            "inverse-primary": "#b1c7f0",
+            "on-primary-fixed-variant": "#314769",
+            "surface-container-high": "#e6e8ea",
+            "on-tertiary-fixed": "#2f1500",
+            "primary": "#001026",
+            "tertiary": "#1e0b00",
+            "background": "#f7f9fb",
+            "secondary": "#1d4ed8",
+            "on-background": "#191c1e",
+            "on-tertiary-container": "#d47300",
+            "surface-variant": "#e0e3e5",
+            "tertiary-container": "#3c1d00",
+            "on-error-container": "#93000a",
+            "on-surface": "#191c1e",
+            "on-secondary-container": "#fffbff",
+            "surface-container-highest": "#e0e3e5",
+            "surface-container": "#eceef0",
+            "on-error": "#ffffff",
+            "surface-dim": "#d8dadc",
+            "secondary-container": "#4069f2",
+            "surface-container-low": "#f2f4f6",
+            "primary-fixed-dim": "#b1c7f0",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed-dim": "#ffb77d",
+            "outline": "#74777f",
+            "on-secondary-fixed": "#001551"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem",
+            "space-xl": "2.5rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "body-md": ["Inter"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-sm": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-md-mobile": ["Plus Jakarta Sans"],
+            "title-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "label-md": ["Inter"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Inter"],
+            "headline-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-lg": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-md-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="min-h-screen flex flex-col bg-surface text-on-surface font-body-md text-body-md antialiased">
+<!-- Sticky TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-4 md:px-10 py-4">
+<a class="flex items-center gap-2.5 text-title-lg font-title-lg font-bold text-primary dark:text-inverse-primary tracking-tight" href="#">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">public</span>
+<span>KUI Portal</span>
+</a>
+<nav class="hidden lg:flex items-center gap-7">
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Beranda</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Profil</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Daftar MoU</a>
+<a class="text-secondary dark:text-inverse-primary font-semibold border-b-2 border-secondary dark:border-inverse-primary pb-1 font-label-lg text-label-lg" href="#">Program Pertukaran</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Berita</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Pengumuman</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-colors duration-200 active:scale-95 transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[18px]">admin_panel_settings</span>
+<span>Login Admin</span>
+</a>
+<button aria-label="Buka menu navigasi" class="lg:hidden p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" id="mobileMenuBtn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden lg:hidden bg-surface-container-lowest px-4 pb-4 pt-2 shadow-sm" id="mobileMenu">
+<nav class="flex flex-col gap-2">
+<a class="px-3 py-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-low" href="#">Beranda</a>
+<a class="px-3 py-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-low" href="#">Profil</a>
+<a class="px-3 py-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-low" href="#">Daftar MoU</a>
+<a class="px-3 py-2 rounded-lg bg-secondary-fixed text-secondary font-semibold font-label-lg text-label-lg" href="#">Program Pertukaran</a>
+<a class="px-3 py-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-low" href="#">Berita</a>
+<a class="px-3 py-2 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-low" href="#">Pengumuman</a>
+<a class="mt-2 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[18px]">admin_panel_settings</span>
+<span>Login Admin</span>
+</a>
+</nav>
+</div>
+</header>
+<!-- Compact Deep Navy Header Banner -->
+<section class="bg-primary-container text-on-primary">
+<div class="max-w-7xl mx-auto px-4 md:px-10 py-10 md:py-12">
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label-md text-label-md text-on-primary-container mb-3">
+<a class="hover:text-on-primary transition-colors" href="#">Beranda</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-on-primary font-medium">Program Pertukaran</span>
+</nav>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-primary mb-3">
+        Program Pertukaran Internasional
+      </h1>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim max-w-3xl">
+        Jelajahi peluang mobilitas akademik bagi mahasiswa dan dosen ke berbagai universitas mitra terkemuka di dunia untuk memperluas jejaring riset, pertukaran budaya, dan pengalaman belajar global.
+      </p>
+</div>
+</section>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-4 md:px-10 py-10 space-y-8">
+<!-- Filter Bar Card -->
+<section aria-label="Filter Program Pertukaran" class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 shadow-sm">
+<form class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4 items-end" id="filterForm">
+<div class="lg:col-span-4">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="searchInput">Pencarian</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-2.5 bg-surface-container-lowest border border-outline-variant rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-secondary focus:border-secondary transition-all" id="searchInput" placeholder="Cari nama program atau universitas..." type="text"/>
+</div>
+</div>
+<div class="lg:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="directionSelect">Arah</label>
+<select class="w-full px-3 py-2.5 bg-surface-container-lowest border border-outline-variant rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary focus:border-secondary" id="directionSelect">
+<option value="all">Semua Arah</option>
+<option value="Inbound">Inbound</option>
+<option value="Outbound">Outbound</option>
+</select>
+</div>
+<div class="lg:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="typeSelect">Jenis Program</label>
+<select class="w-full px-3 py-2.5 bg-surface-container-lowest border border-outline-variant rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary focus:border-secondary" id="typeSelect">
+<option value="all">Semua Jenis</option>
+<option value="Student Exchange">Student Exchange</option>
+<option value="Faculty Exchange">Faculty Exchange</option>
+<option value="Short Course">Short Course</option>
+<option value="Joint Degree">Joint Degree</option>
+</select>
+</div>
+<div class="lg:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="statusSelect">Status</label>
+<select class="w-full px-3 py-2.5 bg-surface-container-lowest border border-outline-variant rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary focus:border-secondary" id="statusSelect">
+<option value="all">Semua Status</option>
+<option value="Dibuka">Dibuka</option>
+<option value="Segera">Segera</option>
+<option value="Ditutup">Ditutup</option>
+</select>
+</div>
+<div class="lg:col-span-2 flex items-center gap-2">
+<button class="flex-1 px-3 py-2.5 rounded-lg bg-surface-container-lowest border border-outline-variant text-primary font-label-lg text-label-lg hover:bg-surface-container-low transition-colors" id="resetBtn" type="button">
+            Reset
+          </button>
+<button class="flex-1 px-3 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-colors" type="submit">
+            Terapkan
+          </button>
+</div>
+</form>
+</section>
+<!-- Results Summary Row -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="resultsSummary">
+        Menampilkan <span class="font-semibold text-on-surface">6</span> dari <span class="font-semibold text-on-surface">24</span> program pertukaran
+      </p>
+<div class="flex items-center gap-2 font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary">verified</span>
+<span>Data mitra terverifikasi KUI</span>
+</div>
+</div>
+<!-- 3-Column Program Cards Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="programGrid">
+<!-- Card 1: Kyoto University Fall Exchange -->
+<article class="program-card group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col hover:shadow-md transition-all duration-200" data-direction="Outbound" data-status="Dibuka" data-type="Student Exchange">
+<div class="relative h-48 overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A bright, editorial photograph of Kyoto University's historic red-brick clock tower and lush green campus courtyard in Japan under clear morning sunlight. International university students walk along the stone pathway carrying books. The scene conveys academic prestige, modern clarity, and institutional trust with crisp architectural details, natural daylight, and balanced deep navy and warm neutral tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5zOAQ-HtbyDsKZ6o2fUtXzjDoWZXWbORTKRDg9-xR2xRmLFtiSRzWeVEKr-ws0Af_vmpHai9-pxHo_ZODVryVY83_Kvf6KuWMdSlaix7zPpiGPJf9QFNlwSvj3yXeIK2-GD4AncmylEex9DVmAEPwexVqHBnFSEnwa6KJlFp_A0wzCecgaHoUM1kS3S1xlKW6yl8bSK0kd6KJgwvT2YeaEmKMrlirI3JCZj0NrmPAhSDPuNJfZgSdjDjw0kWQdA"/>
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Outbound</span>
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">Dibuka</span>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5 group-hover:text-secondary transition-colors">
+            Kyoto University Fall Exchange
+          </h2>
+<p class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span>Kyoto University, Jepang</span>
+</p>
+<div class="space-y-2.5 pt-3 border-t border-outline-variant/60 mb-6">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-secondary">calendar_month</span>
+<span>Semester Ganjil 2025/2026</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-3 py-2 rounded-lg">
+<span>Kuota: <strong class="text-on-surface">15 Mahasiswa</strong></span>
+<span>Batas: <strong class="text-on-surface">30 Mei 2025</strong></span>
+</div>
+</div>
+<a class="mt-auto w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-colors" href="#">
+<span>Detail Program</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 2: TU Munich Engineering Mobility -->
+<article class="program-card group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col hover:shadow-md transition-all duration-200" data-direction="Outbound" data-status="Dibuka" data-type="Student Exchange">
+<div class="relative h-48 overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A modern architectural photograph of Technical University of Munich engineering building in Germany with sleek glass facades and clean concrete geometry. Students collaborate near an outdoor atrium in soft daylight. The aesthetic is crisp, corporate-academic, and minimalist with cool slate grays, deep navy shadows, and bright natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjg2VspapM2AaonYSkwdGcoCi7X0anJflOQO2BTx_WewE7_IPRqUkoM_0YAWUgTgpwp6X35L7hHjoBUa33iVeo0u98JIJdypfj1dxh8G1fc81YKOjsLbErr3YbblMrfjZmTyjTlYv8vQny3FS37rwGgTPA-1nGooQhPt_gqlzjbE0Y5tzSkDcVtXMjng4bYaHFoW5U_n58r67K7YhB73aJCNEmz13jGS1pKJnqMYNAop4X_2Q72og1NDpvDS6_xQ"/>
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Outbound</span>
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">Dibuka</span>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5 group-hover:text-secondary transition-colors">
+            TU Munich Engineering Mobility
+          </h2>
+<p class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span>Technical University of Munich, Jerman</span>
+</p>
+<div class="space-y-2.5 pt-3 border-t border-outline-variant/60 mb-6">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-secondary">calendar_month</span>
+<span>Semester Ganjil 2025/2026</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-3 py-2 rounded-lg">
+<span>Kuota: <strong class="text-on-surface">8 Mahasiswa</strong></span>
+<span>Batas: <strong class="text-on-surface">15 Juni 2025</strong></span>
+</div>
+</div>
+<a class="mt-auto w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-colors" href="#">
+<span>Detail Program</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 3: ASEAN Cultural & Research Summer -->
+<article class="program-card group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col hover:shadow-md transition-all duration-200" data-direction="Inbound" data-status="Segera" data-type="Short Course">
+<div class="relative h-48 overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="An editorial photograph of diverse Southeast Asian university students engaging in a collaborative research seminar inside a bright, sunlit Indonesian university library. Warm wooden tables, laptops, and academic journals are neatly arranged. The mood is welcoming and scholarly, featuring clean light-mode tones, subtle warm amber highlights, and deep navy accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-_SzgC-BT1ptVqUc3ZHi3mAuOvVRLQgc-wUHhN9GLdvLSJ2mUvTecPhA8oL1sKAoTbEaTBxEGTSCGeakpXt9W3SGe2GIR2iIoc5CZj1I6xIC91sqNwik-vgdylnfUqfXbDe1IDj9cFzHEYQ3QzUfgKRhGa796SQuSFM4EWo46ZSppGPYgU5M_WiGPMc-9qNkPj5PoEzbMsz-NKYBizF3JcQ5ShRVBpweFsnBz10FNSPS1hZIMp_ZDFGhgA-ssaw"/>
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm">Inbound</span>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">Segera</span>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5 group-hover:text-secondary transition-colors">
+            ASEAN Cultural &amp; Research Summer
+          </h2>
+<p class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span>Kampus Utama KUI, Indonesia</span>
+</p>
+<div class="space-y-2.5 pt-3 border-t border-outline-variant/60 mb-6">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-secondary">calendar_month</span>
+<span>Semester Pendek 2025</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-3 py-2 rounded-lg">
+<span>Kuota: <strong class="text-on-surface">25 Mahasiswa</strong></span>
+<span>Batas: <strong class="text-on-surface">10 Juli 2025</strong></span>
+</div>
+</div>
+<a class="mt-auto w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-colors" href="#">
+<span>Detail Program</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 4: NUS Faculty Visiting Fellowship -->
+<article class="program-card group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col hover:shadow-md transition-all duration-200" data-direction="Outbound" data-status="Dibuka" data-type="Faculty Exchange">
+<div class="relative h-48 overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A refined photograph of National University of Singapore's contemporary campus plaza with tropical greenery and sleek modern academic buildings under soft morning light. Visiting scholars converse along a shaded walkway. The visual style reflects institutional elegance, crisp white surfaces, slate tones, and deep navy architectural accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0ypiktDUmRvH_OMFJNR98nRqg7gSXOhevwZ0CHGmjsNRe60_cxKSxsVKcZfgQpTbzNezpGgMfs2I1_-Hukst4ly1rSVE5xAzGPJVX5aTjEojnd5Uzj1ihltaNAV7sHQIlJk39AC9AlotADGxs9bKKsZiEUd8WBumsmfQHqhOj8Pv24eRwDLlwu4aq25TZlwAJBGv-IT4F3-iyCUgOelQAuVtbl9u5tXIaO5EEotNu2gk2OAp4g-r5jiXNoijXmg"/>
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Outbound</span>
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">Dibuka</span>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5 group-hover:text-secondary transition-colors">
+            NUS Faculty Visiting Fellowship
+          </h2>
+<p class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span>National University of Singapore, Singapura</span>
+</p>
+<div class="space-y-2.5 pt-3 border-t border-outline-variant/60 mb-6">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-secondary">calendar_month</span>
+<span>Semester Genap 2025/2026</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-3 py-2 rounded-lg">
+<span>Kuota: <strong class="text-on-surface">4 Dosen</strong></span>
+<span>Batas: <strong class="text-on-surface">20 Agustus 2025</strong></span>
+</div>
+</div>
+<a class="mt-auto w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-colors" href="#">
+<span>Detail Program</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 5: Melbourne Joint Degree in Data Science -->
+<article class="program-card group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col hover:shadow-md transition-all duration-200" data-direction="Outbound" data-status="Segera" data-type="Joint Degree">
+<div class="relative h-48 overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="An editorial photograph of the University of Melbourne campus blending sandstone heritage arches with modern glass research pavilions in Australia. Bright daylight illuminates a manicured lawn where graduate students study. The composition is clean, airy, and scholarly, harmonizing with a light-mode academic palette of white, slate, and deep navy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7AC_tn7lEwwmP1V-h6zNxE5eh1ob7iJLa_Kr-o2FAg57KWofW_k_RCl1K8TFtxIpx8-ye3tgHK1WB08moweGDZjweof1olBUd6SvCGSoXgq2v035QXACyBK8T7jmHERS-wdZ18cFtCVj83P8rpR6crK2RnHPS43CPtpQ6yN0UtloWFJ1wkJ6vZwpkl-i1dqIcJaA8HGoNe5yvXJjz6oAtrSO43DtdQUj10gANWUMPfMIaokSNJPxaevhl0hemBw"/>
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Outbound</span>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">Segera</span>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5 group-hover:text-secondary transition-colors">
+            Melbourne Joint Degree in Data Science
+          </h2>
+<p class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span>University of Melbourne, Australia</span>
+</p>
+<div class="space-y-2.5 pt-3 border-t border-outline-variant/60 mb-6">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-secondary">calendar_month</span>
+<span>Tahun Akademik 2025/2026</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-3 py-2 rounded-lg">
+<span>Kuota: <strong class="text-on-surface">10 Mahasiswa</strong></span>
+<span>Batas: <strong class="text-on-surface">1 September 2025</strong></span>
+</div>
+</div>
+<a class="mt-auto w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-colors" href="#">
+<span>Detail Program</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 6: Seoul National University Winter Course -->
+<article class="program-card group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col hover:shadow-md transition-all duration-200" data-direction="Outbound" data-status="Ditutup" data-type="Short Course">
+<div class="relative h-48 overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A crisp, high-key photograph of Seoul National University's modern library and mountain-backed campus in South Korea during late autumn. Clean architectural lines, wide stone steps, and soft natural daylight create an atmosphere of academic rigor and serenity, matching a minimalist corporate-academic aesthetic in slate, white, and navy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnWoL_D3S0fFCVBiHbI-avk4csNs1-WTVUOuBVzKbawHlZAlarpC7PUQXaDLuQ5qff2_R9ZpJ_IA-9YWyhd4L6jikchQxatciWS0rd2ckBe9GIh7pVmAhdazT2OVIw9N19UDB7thBCUijtuAOdo9ZAr2mXLvKv7I2gxOo5U0R2YMWeD5WkCEWInz--te5FzsqOlh6KmF9l5Rt2Pi_TFqu05vXFiGdB2CCjwBMGkM6XwVlE4b9vf3r-ruGbIQwlYg"/>
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Outbound</span>
+<span class="px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">Ditutup</span>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5 group-hover:text-secondary transition-colors">
+            Seoul National University Winter Course
+          </h2>
+<p class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span>Seoul National University, Korea Selatan</span>
+</p>
+<div class="space-y-2.5 pt-3 border-t border-outline-variant/60 mb-6">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-secondary">calendar_month</span>
+<span>Semester Genap 2024/2025</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-3 py-2 rounded-lg">
+<span>Kuota: <strong class="text-on-surface">20 Mahasiswa</strong></span>
+<span>Batas: <strong class="text-on-surface">15 November 2024</strong></span>
+</div>
+</div>
+<a class="mt-auto w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-colors" href="#">
+<span>Detail Program</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+</section>
+<!-- Pagination -->
+<nav aria-label="Paginasi Program Pertukaran" class="flex items-center justify-center pt-4">
+<ul class="inline-flex items-center gap-1.5">
+<li>
+<a class="inline-flex items-center gap-1 px-3 py-2 rounded-lg bg-surface-container-lowest border border-outline-variant font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+<span>Sebelumnya</span>
+</a>
+</li>
+<li>
+<a aria-current="page" class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg font-semibold" href="#">1</a>
+</li>
+<li>
+<a class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-label-lg text-label-lg hover:bg-surface-container-low transition-colors" href="#">2</a>
+</li>
+<li>
+<a class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-label-lg text-label-lg hover:bg-surface-container-low transition-colors" href="#">3</a>
+</li>
+<li>
+<span class="inline-flex items-center justify-center w-10 h-10 text-on-surface-variant font-label-lg text-label-lg">...</span>
+</li>
+<li>
+<a class="inline-flex items-center gap-1 px-3 py-2 rounded-lg bg-surface-container-lowest border border-outline-variant font-label-lg text-label-lg text-on-surface hover:bg-surface-container-low transition-colors" href="#">
+<span>Berikutnya</span>
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</a>
+</li>
+</ul>
+</nav>
+</main>
+<!-- Institutional Footer -->
+<footer class="w-full mt-auto bg-primary-container dark:bg-primary border-t border-outline-variant dark:border-outline">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-10 py-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Column 1: Brand & Copyright -->
+<div class="space-y-3">
+<div class="flex items-center gap-2 text-title-lg font-title-lg font-bold text-on-primary dark:text-inverse-on-surface">
+<span class="material-symbols-outlined text-primary-fixed" style="font-variation-settings: 'FILL' 1;">public</span>
+<span>KUI Portal</span>
+</div>
+<p class="text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm leading-relaxed">
+          Portal resmi Kantor Urusan Internasional dan Kerja Sama untuk pengelolaan kemitraan global, mobilitas akademik, dan layanan mahasiswa internasional.
+        </p>
+<p class="text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm pt-2">
+          © 2025 Portal Kerja Sama dan Internasional (KUI). Hak Cipta Dilindungi.
+        </p>
+</div>
+<!-- Column 2: Tautan Cepat -->
+<div>
+<h3 class="font-title-md text-title-md text-on-primary dark:text-inverse-on-surface mb-4">Tautan Cepat</h3>
+<ul class="grid grid-cols-2 gap-2.5">
+<li><a class="text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#">Beranda</a></li>
+<li><a class="text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#">Daftar MoU</a></li>
+<li><a class="text-on-primary dark:text-inverse-on-surface font-semibold text-body-sm font-body-sm hover:text-on-primary transition-colors duration-200" href="#">Program Pertukaran</a></li>
+<li><a class="text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#">Program Studi</a></li>
+<li><a class="text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#">Fasilitas</a></li>
+<li><a class="text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#">Kontak &amp; Jam Layanan</a></li>
+</ul>
+</div>
+<!-- Column 3: Kontak & Jam Layanan -->
+<div>
+<h3 class="font-title-md text-title-md text-on-primary dark:text-inverse-on-surface mb-4">Kontak &amp; Jam Layanan</h3>
+<ul class="space-y-2.5 text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed mt-0.5">location_on</span>
+<span>Gedung Rektorat Lantai 2, Kantor Urusan Internasional</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed">mail</span>
+<span>kui@universitas.ac.id</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed">call</span>
+<span>(021) 786-3456</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed">schedule</span>
+<span>Senin - Jumat, 08.00 - 16.00 WIB</span>
+</li>
+</ul>
+</div>
+</div>
+</footer>
+<script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Lightweight client-side filter interaction
+    const filterForm = document.getElementById('filterForm');
+    const resetBtn = document.getElementById('resetBtn');
+    const searchInput = document.getElementById('searchInput');
+    const directionSelect = document.getElementById('directionSelect');
+    const typeSelect = document.getElementById('typeSelect');
+    const statusSelect = document.getElementById('statusSelect');
+    const cards = document.querySelectorAll('.program-card');
+    const resultsSummary = document.getElementById('resultsSummary');
+
+    function applyFilters() {
+      const query = searchInput.value.trim().toLowerCase();
+      const dir = directionSelect.value;
+      const type = typeSelect.value;
+      const status = statusSelect.value;
+      let visibleCount = 0;
+
+      cards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        const matchQuery = !query || text.includes(query);
+        const matchDir = dir === 'all' || card.dataset.direction === dir;
+        const matchType = type === 'all' || card.dataset.type === type;
+        const matchStatus = status === 'all' || card.dataset.status === status;
+
+        if (matchQuery && matchDir && matchType && matchStatus) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      resultsSummary.innerHTML = `Menampilkan <span class="font-semibold text-on-surface">${visibleCount}</span> dari <span class="font-semibold text-on-surface">24</span> program pertukaran`;
+    }
+
+    filterForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      applyFilters();
+    });
+
+    resetBtn.addEventListener('click', () => {
+      filterForm.reset();
+      applyFilters();
+    });
+  </script>
+</body></html>

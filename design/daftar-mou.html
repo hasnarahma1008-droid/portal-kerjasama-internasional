@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daftar MoU &amp; Perjanjian Kerja Sama — KUI Portal</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface-variant": "#44474e",
+            "on-secondary-container": "#fffbff",
+            "on-surface": "#191c1e",
+            "surface-container": "#eceef0",
+            "surface-container-high": "#e6e8ea",
+            "on-tertiary-fixed": "#2f1500",
+            "secondary-container": "#4069f2",
+            "on-tertiary-fixed-variant": "#6e3900",
+            "on-primary-container": "#778db2",
+            "surface-tint": "#495f82",
+            "outline": "#74777f",
+            "tertiary-fixed-dim": "#ffb77d",
+            "surface": "#f7f9fb",
+            "secondary-fixed-dim": "#b7c4ff",
+            "primary-container": "#0b2545",
+            "outline-variant": "#c4c6cf",
+            "on-primary-fixed": "#001c3b",
+            "tertiary-fixed": "#ffdcc3",
+            "tertiary": "#1e0b00",
+            "on-primary-fixed-variant": "#314769",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#d47300",
+            "surface-container-low": "#f2f4f6",
+            "on-secondary": "#ffffff",
+            "on-error": "#ffffff",
+            "surface-container-highest": "#e0e3e5",
+            "error": "#ba1a1a",
+            "on-secondary-fixed-variant": "#0039b5",
+            "secondary": "#1d4ed8",
+            "surface-variant": "#e0e3e5",
+            "background": "#f7f9fb",
+            "surface-dim": "#d8dadc",
+            "tertiary-container": "#3c1d00",
+            "on-error-container": "#93000a",
+            "inverse-primary": "#b1c7f0",
+            "secondary-fixed": "#dce1ff",
+            "surface-container-lowest": "#ffffff",
+            "on-background": "#191c1e",
+            "inverse-surface": "#2d3133",
+            "on-primary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "primary": "#001026",
+            "primary-fixed": "#d5e3ff",
+            "on-secondary-fixed": "#001551",
+            "primary-fixed-dim": "#b1c7f0",
+            "inverse-on-surface": "#eff1f3",
+            "surface-bright": "#f7f9fb"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "gutter": "1.5rem",
+            "space-xl": "2.5rem",
+            "margin": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "title-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-md-mobile": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "body-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "label-lg": ["Inter"],
+            "title-md": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-sm": ["Inter"],
+            "label-md": ["Inter"]
+          },
+          "fontSize": {
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-md-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col font-body-md text-body-md antialiased">
+<!-- 1. Sticky Top Navbar (TopNavBar) -->
+<header class="sticky top-0 w-full z-50 bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-4 md:px-10 py-4 gap-4">
+<a class="flex items-center gap-3 shrink-0 group" href="#">
+<div class="w-9 h-9 rounded-lg bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</div>
+<div class="flex flex-col">
+<span class="text-title-lg font-title-lg font-bold text-primary dark:text-inverse-primary leading-tight">KUI Portal</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant hidden sm:block">Kerja Sama &amp; Internasional</span>
+</div>
+</a>
+<nav class="hidden lg:flex items-center gap-6">
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Beranda</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Profil</a>
+<a class="text-secondary dark:text-inverse-primary font-semibold border-b-2 border-secondary dark:border-inverse-primary pb-1 font-label-lg text-label-lg" href="#">Daftar MoU</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Program Pertukaran</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Berita</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Pengumuman</a>
+</nav>
+<div class="flex items-center gap-3 shrink-0">
+<a class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-colors duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[18px]">admin_panel_settings</span>
+<span>Login Admin</span>
+</a>
+<button aria-label="Menu" class="lg:hidden inline-flex items-center justify-center p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden lg:hidden bg-surface-container-lowest px-4 pb-4 space-y-2 shadow-sm" id="mobile-menu">
+<a class="block px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low" href="#">Beranda</a>
+<a class="block px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low" href="#">Profil</a>
+<a class="block px-3 py-2 rounded-lg font-label-lg text-label-lg bg-secondary-fixed text-on-secondary-fixed-variant font-semibold" href="#">Daftar MoU</a>
+<a class="block px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low" href="#">Program Pertukaran</a>
+<a class="block px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low" href="#">Berita</a>
+<a class="block px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low" href="#">Pengumuman</a>
+</div>
+</header>
+<!-- 2. Compact Deep Navy Page Header Banner -->
+<section class="bg-primary-container text-on-primary pt-10 pb-16">
+<div class="max-w-7xl mx-auto px-4 md:px-10">
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label-md text-label-md text-on-primary-container mb-3">
+<a class="hover:text-on-primary transition-colors" href="#">Beranda</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-on-primary font-medium">Daftar MoU</span>
+</nav>
+<h1 class="font-headline-md-mobile md:font-headline-lg text-headline-md-mobile md:text-headline-lg text-on-primary tracking-tight">
+        Daftar MoU &amp; Perjanjian Kerja Sama
+      </h1>
+<p class="font-body-md text-body-md text-primary-fixed-dim mt-2 max-w-2xl">
+        Repositori resmi dokumen nota kesepahaman (MoU), perjanjian kerja sama (MoA), dan implementation arrangement (IA) tingkat nasional maupun internasional.
+      </p>
+</div>
+</section>
+<!-- Main Content Area -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-4 md:px-10 -mt-8 pb-16">
+<!-- 3. Clean White Filter Bar -->
+<section aria-label="Filter Dokumen Kerja Sama" class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 md:p-6 shadow-sm mb-8">
+<form class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 items-end" id="filter-form">
+<div class="lg:col-span-4">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="search-input">Pencarian</label>
+<div class="relative">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+<input class="w-full pl-9 pr-3 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-secondary focus:border-secondary" id="search-input" placeholder="Cari nama mitra atau nomor dokumen..." type="text"/>
+</div>
+</div>
+<div class="lg:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="type-select">Jenis Dokumen</label>
+<select class="w-full px-3 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary focus:border-secondary" id="type-select">
+<option value="">Semua Jenis</option>
+<option value="MoU">MoU</option>
+<option value="MoA">MoA</option>
+<option value="IA">IA</option>
+</select>
+</div>
+<div class="lg:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="status-select">Status</label>
+<select class="w-full px-3 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary focus:border-secondary" id="status-select">
+<option value="">Semua Status</option>
+<option value="Aktif">Aktif</option>
+<option value="Akan Berakhir">Akan Berakhir</option>
+<option value="Berakhir">Berakhir</option>
+</select>
+</div>
+<div class="lg:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="country-select">Negara</label>
+<select class="w-full px-3 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary focus:border-secondary" id="country-select">
+<option value="">Semua Negara</option>
+<option value="Jepang">Jepang</option>
+<option value="Jerman">Jerman</option>
+<option value="Australia">Australia</option>
+<option value="Malaysia">Malaysia</option>
+<option value="Indonesia">Indonesia</option>
+<option value="Korea Selatan">Korea Selatan</option>
+<option value="Belanda">Belanda</option>
+<option value="Singapura">Singapura</option>
+<option value="Inggris">Inggris</option>
+</select>
+</div>
+<div class="lg:col-span-2 flex items-center gap-2">
+<button class="flex-1 px-3 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest font-label-lg text-label-lg text-primary hover:bg-surface-container-low transition-colors" id="reset-btn" type="button">
+            Reset
+          </button>
+<button class="flex-1 px-3 py-2 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-colors" type="submit">
+            Terapkan
+          </button>
+</div>
+</form>
+</section>
+<!-- 4. Summary Count -->
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-6">
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="summary-count">
+        Menampilkan <span class="font-semibold text-on-surface">9</span> dari <span class="font-semibold text-on-surface">48</span> perjanjian
+      </p>
+<div aria-label="Legenda Status" class="flex flex-wrap items-center gap-2"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>Aktif</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 text-amber-700 border border-amber-200 font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>Akan Berakhir</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>Berakhir</span></div></div>
+<!-- 5. Responsive 3-Column Grid of Agreement Cards -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="agreement-grid">
+<!-- Card 1 -->
+<article class="agreement-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:shadow-md transition-shadow duration-200 shadow-sm" data-country="Jepang" data-search="Kyoto University of Advanced Science No. 014/KUI/MoU/2024" data-status="Aktif" data-type="MoU">
+<div>
+<div class="flex items-start justify-between gap-3 mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono tabular-nums">No. 014/KUI/MoU/2024</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+              Jepang
+            </span>
+</div>
+<h2 class="font-title-md text-title-md text-primary mb-3">Kyoto University of Advanced Science</h2>
+<div class="flex flex-wrap items-center gap-2 mb-4">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">Internasional</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">MoU</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label-sm text-label-sm">Riset Bersama</span></div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Periode: 2024–2029</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            Aktif
+          </span>
+<div class="flex items-center gap-2"><a aria-label="Dokumen" class="inline-flex items-center justify-center w-8 h-8 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low transition-colors" href="#" title="Dokumen"><span class="material-symbols-outlined text-[18px]">description</span></a><a class="font-label-lg text-label-lg text-secondary hover:text-primary-container transition-colors" href="#">Lihat Detail →</a></div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="agreement-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:shadow-md transition-shadow duration-200 shadow-sm" data-country="Jerman" data-search="Technische Universität München No. 021/KUI/MoA/2023" data-status="Aktif" data-type="MoA">
+<div>
+<div class="flex items-start justify-between gap-3 mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono tabular-nums">No. 021/KUI/MoA/2023</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+              Jerman
+            </span>
+</div>
+<h2 class="font-title-md text-title-md text-primary mb-3">Technische Universität München</h2>
+<div class="flex flex-wrap items-center gap-2 mb-4">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">Internasional</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">MoA</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label-sm text-label-sm">Double Degree</span></div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Periode: 2023–2028</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            Aktif
+          </span>
+<div class="flex items-center gap-2"><a aria-label="Dokumen" class="inline-flex items-center justify-center w-8 h-8 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low transition-colors" href="#" title="Dokumen"><span class="material-symbols-outlined text-[18px]">description</span></a><a class="font-label-lg text-label-lg text-secondary hover:text-primary-container transition-colors" href="#">Lihat Detail →</a></div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="agreement-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:shadow-md transition-shadow duration-200 shadow-sm" data-country="Australia" data-search="The University of Queensland No. 008/KUI/MoU/2021" data-status="Akan Berakhir" data-type="MoU">
+<div>
+<div class="flex items-start justify-between gap-3 mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono tabular-nums">No. 008/KUI/MoU/2021</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+              Australia
+            </span>
+</div>
+<h2 class="font-title-md text-title-md text-primary mb-3">The University of Queensland</h2>
+<div class="flex flex-wrap items-center gap-2 mb-4">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">Internasional</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">MoU</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label-sm text-label-sm">Pertukaran Mahasiswa</span></div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Periode: 2021–2025</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+            Akan Berakhir
+          </span>
+<div class="flex items-center gap-2"><a aria-label="Dokumen" class="inline-flex items-center justify-center w-8 h-8 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low transition-colors" href="#" title="Dokumen"><span class="material-symbols-outlined text-[18px]">description</span></a><a class="font-label-lg text-label-lg text-secondary hover:text-primary-container transition-colors" href="#">Lihat Detail →</a></div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="agreement-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:shadow-md transition-shadow duration-200 shadow-sm" data-country="Malaysia" data-search="Universiti Malaya No. 032/KUI/IA/2024" data-status="Aktif" data-type="IA">
+<div>
+<div class="flex items-start justify-between gap-3 mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono tabular-nums">No. 032/KUI/IA/2024</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+              Malaysia
+            </span>
+</div>
+<h2 class="font-title-md text-title-md text-primary mb-3">Universiti Malaya</h2>
+<div class="flex flex-wrap items-center gap-2 mb-4">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">Internasional</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">IA</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label-sm text-label-sm">Magang Internasional</span></div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Periode: 2024–2027</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            Aktif
+          </span>
+<div class="flex items-center gap-2"><a aria-label="Dokumen" class="inline-flex items-center justify-center w-8 h-8 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low transition-colors" href="#" title="Dokumen"><span class="material-symbols-outlined text-[18px]">description</span></a><a class="font-label-lg text-label-lg text-secondary hover:text-primary-container transition-colors" href="#">Lihat Detail →</a></div>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="agreement-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:shadow-md transition-shadow duration-200 shadow-sm" data-country="Indonesia" data-search="Institut Teknologi Bandung No. 019/KUI/MoU/2023" data-status="Aktif" data-type="MoU">
+<div>
+<div class="flex items-start justify-between gap-3 mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono tabular-nums">No. 019/KUI/MoU/2023</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+              Indonesia
+            </span>
+</div>
+<h2 class="font-title-md text-title-md text-primary mb-3">Institut Teknologi Bandung</h2>
+<div class="flex flex-wrap items-center gap-2 mb-4">
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">Nasional</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">MoU</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label-sm text-label-sm">Pengabdian Masyarakat</span></div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Periode: 2023–2028</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            Aktif
+          </span>
+<div class="flex items-center gap-2"><a aria-label="Dokumen" class="inline-flex items-center justify-center w-8 h-8 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low transition-colors" href="#" title="Dokumen"><span class="material-symbols-outlined text-[18px]">description</span></a><a class="font-label-lg text-label-lg text-secondary hover:text-primary-container transition-colors" href="#">Lihat Detail →</a></div>
+</div>
+</article>
+<!-- Card 6 -->
+<article class="agreement-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:shadow-md transition-shadow duration-200 shadow-sm" data-country="Korea Selatan" data-search="Seoul National University No. 027/KUI/MoA/2024" data-status="Aktif" data-type="MoA">
+<div>
+<div class="flex items-start justify-between gap-3 mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono tabular-nums">No. 027/KUI/MoA/2024</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+              Korea Selatan
+            </span>
+</div>
+<h2 class="font-title-md text-title-md text-primary mb-3">Seoul National University</h2>
+<div class="flex flex-wrap items-center gap-2 mb-4">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">Internasional</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">MoA</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label-sm text-label-sm">Riset Bersama</span></div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Periode: 2024–2029</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            Aktif
+          </span>
+<div class="flex items-center gap-2"><a aria-label="Dokumen" class="inline-flex items-center justify-center w-8 h-8 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low transition-colors" href="#" title="Dokumen"><span class="material-symbols-outlined text-[18px]">description</span></a><a class="font-label-lg text-label-lg text-secondary hover:text-primary-container transition-colors" href="#">Lihat Detail →</a></div>
+</div>
+</article>
+<!-- Card 7 -->
+<article class="agreement-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:shadow-md transition-shadow duration-200 shadow-sm" data-country="Belanda" data-search="Delft University of Technology No. 004/KUI/MoU/2019" data-status="Berakhir" data-type="MoU">
+<div>
+<div class="flex items-start justify-between gap-3 mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono tabular-nums">No. 004/KUI/MoU/2019</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+              Belanda
+            </span>
+</div>
+<h2 class="font-title-md text-title-md text-primary mb-3">Delft University of Technology</h2>
+<div class="flex flex-wrap items-center gap-2 mb-4">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">Internasional</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">MoU</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label-sm text-label-sm">Pertukaran Mahasiswa</span></div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Periode: 2019–2024</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+            Berakhir
+          </span>
+<div class="flex items-center gap-2"><a aria-label="Dokumen" class="inline-flex items-center justify-center w-8 h-8 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low transition-colors" href="#" title="Dokumen"><span class="material-symbols-outlined text-[18px]">description</span></a><a class="font-label-lg text-label-lg text-secondary hover:text-primary-container transition-colors" href="#">Lihat Detail →</a></div>
+</div>
+</article>
+<!-- Card 8 -->
+<article class="agreement-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:shadow-md transition-shadow duration-200 shadow-sm" data-country="Singapura" data-search="National University of Singapore No. 041/KUI/IA/2024" data-status="Aktif" data-type="IA">
+<div>
+<div class="flex items-start justify-between gap-3 mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono tabular-nums">No. 041/KUI/IA/2024</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+              Singapura
+            </span>
+</div>
+<h2 class="font-title-md text-title-md text-primary mb-3">National University of Singapore</h2>
+<div class="flex flex-wrap items-center gap-2 mb-4">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">Internasional</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">IA</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label-sm text-label-sm">Magang Internasional</span></div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Periode: 2024–2026</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            Aktif
+          </span>
+<div class="flex items-center gap-2"><a aria-label="Dokumen" class="inline-flex items-center justify-center w-8 h-8 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low transition-colors" href="#" title="Dokumen"><span class="material-symbols-outlined text-[18px]">description</span></a><a class="font-label-lg text-label-lg text-secondary hover:text-primary-container transition-colors" href="#">Lihat Detail →</a></div>
+</div>
+</article>
+<!-- Card 9 -->
+<article class="agreement-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:shadow-md transition-shadow duration-200 shadow-sm" data-country="Inggris" data-search="University of Manchester No. 011/KUI/MoU/2020" data-status="Akan Berakhir" data-type="MoU">
+<div>
+<div class="flex items-start justify-between gap-3 mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant font-mono tabular-nums">No. 011/KUI/MoU/2020</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+              Inggris
+            </span>
+</div>
+<h2 class="font-title-md text-title-md text-primary mb-3">University of Manchester</h2>
+<div class="flex flex-wrap items-center gap-2 mb-4">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">Internasional</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">MoU</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label-sm text-label-sm">Double Degree</span></div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Periode: 2020–2025</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+            Akan Berakhir
+          </span>
+<div class="flex items-center gap-2"><a aria-label="Dokumen" class="inline-flex items-center justify-center w-8 h-8 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low transition-colors" href="#" title="Dokumen"><span class="material-symbols-outlined text-[18px]">description</span></a><a class="font-label-lg text-label-lg text-secondary hover:text-primary-container transition-colors" href="#">Lihat Detail →</a></div>
+</div>
+</article>
+</section>
+<!-- Empty State -->
+<div class="hidden bg-surface-container-lowest border border-outline-variant rounded-xl p-10 text-center my-8" id="empty-state">
+<span class="material-symbols-outlined text-[40px] text-outline mb-2">folder_off</span>
+<h3 class="font-title-md text-title-md text-primary mb-1">Dokumen tidak ditemukan</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Coba ubah kata kunci pencarian atau reset filter untuk melihat seluruh perjanjian.</p>
+</div>
+<!-- 6. Pagination Bar -->
+<nav aria-label="Navigasi Halaman" class="mt-10 flex items-center justify-center gap-1.5">
+<button class="px-3 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button">
+        Sebelumnya
+      </button>
+<button class="w-9 h-9 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg" type="button">
+        1
+      </button>
+<button class="w-9 h-9 rounded-lg border border-outline-variant bg-surface-container-lowest font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button">
+        2
+      </button>
+<button class="w-9 h-9 rounded-lg border border-outline-variant bg-surface-container-lowest font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button">
+        3
+      </button>
+<span class="px-2 font-label-lg text-label-lg text-on-surface-variant">...</span>
+<button class="w-9 h-9 rounded-lg border border-outline-variant bg-surface-container-lowest font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button">
+        6
+      </button>
+<button class="px-3 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest font-label-lg text-label-lg text-primary hover:bg-surface-container-low transition-colors" type="button">
+        Berikutnya
+      </button>
+</nav>
+</main>
+<!-- 7. Institutional Deep Navy Footer -->
+<footer class="w-full mt-auto bg-primary-container dark:bg-primary border-t border-outline-variant dark:border-outline text-on-primary">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-10 py-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+<div>
+<div class="flex items-center gap-2.5 mb-3">
+<span class="material-symbols-outlined text-[24px] text-inverse-primary">public</span>
+<span class="text-title-lg font-title-lg font-bold text-on-primary dark:text-inverse-on-surface">KUI Portal</span>
+</div>
+<p class="text-body-sm font-body-sm text-primary-fixed-dim leading-relaxed">
+          Kantor Urusan Internasional &amp; Kerja Sama Universitas.<br/>
+          Gedung Rektorat Lantai 2, Jl. Pendidikan Raya No. 1, Indonesia.
+        </p>
+</div>
+<div>
+<h3 class="text-title-md font-title-md text-on-primary mb-3">Tautan Cepat</h3>
+<ul class="grid grid-cols-2 gap-y-2 gap-x-4">
+<li><a class="text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#">Beranda</a></li>
+<li><a class="text-on-primary dark:text-inverse-on-surface font-semibold text-body-sm font-body-sm" href="#">Daftar MoU</a></li>
+<li><a class="text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#">Program Pertukaran</a></li>
+<li><a class="text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#">Program Studi</a></li>
+<li><a class="text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#">Fasilitas</a></li>
+<li><a class="text-on-primary-container dark:text-surface-variant text-body-sm font-body-sm hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#">Kontak &amp; Jam Layanan</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-title-md font-title-md text-on-primary mb-3">Kontak &amp; Jam Layanan</h3>
+<ul class="space-y-2 text-body-sm font-body-sm text-primary-fixed-dim">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">mail</span>
+<span>kui@universitas.ac.id</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">call</span>
+<span>+62 (021) 555-0192</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>Senin – Jumat, 08.00 – 16.00 WIB</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-on-primary-fixed-variant/40">
+<div class="max-w-7xl mx-auto px-4 md:px-10 py-4 text-center md:text-left">
+<p class="text-body-sm font-body-sm text-primary-fixed-dim">© 2025 Portal Kerja Sama dan Internasional (KUI). Hak Cipta Dilindungi.</p>
+</div>
+</div>
+</footer>
+<script>
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    const filterForm = document.getElementById('filter-form');
+    const searchInput = document.getElementById('search-input');
+    const typeSelect = document.getElementById('type-select');
+    const statusSelect = document.getElementById('status-select');
+    const countrySelect = document.getElementById('country-select');
+    const resetBtn = document.getElementById('reset-btn');
+    const cards = document.querySelectorAll('.agreement-card');
+    const summaryCount = document.getElementById('summary-count');
+    const emptyState = document.getElementById('empty-state');
+
+    function applyFilters() {
+      const q = searchInput.value.trim().toLowerCase();
+      const type = typeSelect.value;
+      const status = statusSelect.value;
+      const country = countrySelect.value;
+      let visible = 0;
+
+      cards.forEach((card) => {
+        const matchSearch = !q || card.dataset.search.toLowerCase().includes(q);
+        const matchType = !type || card.dataset.type === type;
+        const matchStatus = !status || card.dataset.status === status;
+        const matchCountry = !country || card.dataset.country === country;
+
+        if (matchSearch && matchType && matchStatus && matchCountry) {
+          card.classList.remove('hidden');
+          visible++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      summaryCount.innerHTML = `Menampilkan <span class="font-semibold text-on-surface">${visible}</span> dari <span class="font-semibold text-on-surface">48</span> perjanjian`;
+      emptyState.classList.toggle('hidden', visible > 0);
+    }
+
+    filterForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      applyFilters();
+    });
+
+    resetBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      typeSelect.value = '';
+      statusSelect.value = '';
+      countrySelect.value = '';
+      applyFilters();
+    });
+  </script>
+</body></html>
